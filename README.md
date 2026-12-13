@@ -79,5 +79,15 @@ R, Shiny, bslib, dplyr, ranger, plotly, leaflet and DT.
 install.packages(c("shiny", "bslib", "dplyr", "readr", "stringr",
                    "ranger", "plotly", "leaflet", "DT", "jsonlite"))
 
-source("prep_data.R")   # cleans the data and trains the models
-shiny::runApp()
+shiny::runApp()   # uses the prepared aqar_bundle.rds
+```
+
+To rebuild the bundle from scratch, add the three CSV files
+(`saudi-real-estate-listings.csv`, `saudi-apartments.csv`, `SA_Aqar.csv`)
+and run `source("prep_data.R")`. They are not included here because the
+rental file contains advertisers' phone numbers.
+
+## License
+
+The code is released under the MIT License. The listing data comes from
+third-party public datasets and remains subject to their own terms.
